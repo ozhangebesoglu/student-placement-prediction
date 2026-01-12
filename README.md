@@ -1,4 +1,4 @@
-# 🎓 Öğrenci İşe Yerleşme Tahmini (Campus Placement Prediction)
+# Öğrenci İşe Yerleşme Tahmini (Campus Placement Prediction)
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)](https://jupyter.org/)
@@ -8,7 +8,7 @@
 
 ---
 
-## 📋 Proje Özeti
+## Proje Özeti
 
 | Özellik | Değer |
 |---------|-------|
@@ -21,7 +21,7 @@
 
 ---
 
-## 📊 Veri Seti
+## Veri Seti
 
 **Kaynak:** [Kaggle - Campus Recruitment](https://www.kaggle.com/datasets/benroshan/factors-affecting-campus-placement)
 
@@ -43,7 +43,7 @@
 
 ---
 
-## 🔍 EDA Bulguları
+## EDA Bulguları
 
 ### Temel İstatistikler
 - **Yerleşme Oranı:** %68.8
@@ -61,7 +61,7 @@
 
 ---
 
-## 🤖 Kullanılan Modeller
+## Kullanılan Modeller
 
 | Model | Accuracy | ROC-AUC |
 |-------|----------|---------|
@@ -71,7 +71,7 @@
 
 ---
 
-## 📁 Dosya Yapısı
+## Dosya Yapısı
 
 ```
 student-placement-prediction/
@@ -85,7 +85,7 @@ student-placement-prediction/
 
 ---
 
-## 🚀 Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 
 ### 1. Repository'yi Klonla
 ```bash
@@ -105,7 +105,7 @@ jupyter notebook Ogrenci_Yerlesme_Tahmini.ipynb
 
 ---
 
-## 📈 Sonuçlar
+## Sonuçlar
 
 ### Model Performansı
 - En iyi model **Random Forest** ile **%87** accuracy elde edildi
@@ -122,7 +122,7 @@ jupyter notebook Ogrenci_Yerlesme_Tahmini.ipynb
 
 ---
 
-## 🛠️ Kullanılan Teknolojiler
+## Kullanılan Teknolojiler
 
 - **Python 3.8+**
 - **pandas** - Veri manipülasyonu
@@ -132,16 +132,16 @@ jupyter notebook Ogrenci_Yerlesme_Tahmini.ipynb
 
 ---
 
-## 👤 Hazırlayan
+## Hazırlayan
 
 **Özhan Gebeşoğlu**
 
-- 🎓 Mersin Üniversitesi - Bilişim Sistemleri ve Teknolojileri
-- 🐙 GitHub: [@ozhangebesoglu](https://github.com/ozhangebesoglu)
+- Mersin Üniversitesi - Bilişim Sistemleri ve Teknolojileri
+- GitHub: [@ozhangebesoglu](https://github.com/ozhangebesoglu)
 
 ---
 
-## 📄 Lisans
+## Lisans
 
 Bu proje MIT lisansı altında lisanslanmıştır.
 
